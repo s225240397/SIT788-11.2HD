@@ -1,0 +1,5 @@
+azure-ai-projects>=1.0.0
+azure-identity>=1.19.0
+openai>=1.55.0
+chainlit>=2.0.0
+python-dotenv>=1.0.1
